@@ -8,7 +8,7 @@ Built with **Next.js**, **React**, **TypeScript**, and **Tailwind CSS**.
 
 Deploy your latest build to GitHub Pages or Netlify. Live URL:
 
-`https://harshchaklaseeya.github.io/portfolio/`
+`https://harshdchaklasiya.github.io/`
 
 ## Features
 
@@ -63,8 +63,8 @@ src/
 ### Install
 
 ```bash
-git clone https://github.com/harshchaklaseeya/portfolio.git
-cd portfolio
+git clone https://github.com/harshdchaklasiya/harshdchaklasiya.github.io.git
+cd harshdchaklasiya.github.io
 npm install
 ```
 
@@ -115,7 +115,7 @@ Shared types live in `src/types/portfolio.ts`; update when adding new data shape
 2. In **Settings → Pages → Build and deployment**, select **GitHub Actions**.
 3. The workflow at `.github/workflows/deploy.yml` builds `./out/` and deploys automatically on every push.
 
-The workflow auto-detects whether the repo is a user root repo (`harshchaklaseeya.github.io`) or a project repo (sets `NEXT_PUBLIC_BASE_PATH=/portfolio` automatically).
+The workflow auto-detects whether the repo is a user root repo (`harshdchaklasiya.github.io`) or a project repo (sets `NEXT_PUBLIC_BASE_PATH=/portfolio` automatically).
 
 ### Vercel (alternative)
 
@@ -128,6 +128,6 @@ Private portfolio project. All rights reserved.
 
 ## Contact
 
-- **GitHub:** [@harshcd](https://github.com/harshcd)
+- **GitHub:** [@harshdchaklasiya](https://github.com/harshdchaklasiya)
 - **Email:** ghanshyam.chaklasiya@gmail.com
 - **Phone:** +91 9033066890

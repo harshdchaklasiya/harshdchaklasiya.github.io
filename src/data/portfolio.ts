@@ -210,7 +210,7 @@ export const resumeProjects = [
       "Venue booking and tournament schedule management.",
     ],
     techStack: ["Android", "Java"],
-    liveUrl: "https://harshchaklaseeya.github.io/tenncricclub/",
+    liveUrl: "https://harshdchaklasiya.github.io/tenncricclub/",
   },
   {
     title: "SCAN-IT",
@@ -223,7 +223,7 @@ export const resumeProjects = [
       "Integrated online checkout and digital payments.",
     ],
     techStack: ["Android", "Java", "QR Scanning", "Payments"],
-    liveUrl: "https://harshchaklaseeya.github.io/scanit/",
+    liveUrl: "https://harshdchaklasiya.github.io/scanit/",
   },
   {
     title: "MultiMo",
@@ -236,7 +236,7 @@ export const resumeProjects = [
       "Built with a fast, responsive Next.js static-export architecture.",
     ],
     techStack: ["Next.js", "TypeScript", "AI Models", "Tailwind CSS"],
-    liveUrl: "https://harshchaklaseeya.github.io/multimo/",
+    liveUrl: "https://harshdchaklasiya.github.io/multimo/",
   },
 ];
 

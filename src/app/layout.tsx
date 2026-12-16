@@ -14,7 +14,7 @@ const description =
   "Senior Software Engineer with 5+ years of experience shipping 14+ Android apps (Java, Kotlin, Jetpack Compose) reaching 20M+ users worldwide, powered by AI agent workflows and automation.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://harshchaklaseeya.github.io"),
+  metadataBase: new URL("https://harshdchaklasiya.github.io"),
   title: "Harsh Chaklasiya · Senior Software Engineer · Mobile & AI Automation",
   description,
   openGraph: {
